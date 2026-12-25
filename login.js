@@ -227,7 +227,7 @@ joinBtn.addEventListener("click", () => {
 
 // ================= Google Identity Services =================
 const GOOGLE_CLIENT_ID =
-  "486200366023-g5gsb7jr5k85npcfjpddg44klp56rngj.apps.googleusercontent.com";
+  "697007499635-i214g9fj1e4gth5m3bkmg1qtn405e9g3.apps.googleusercontent.com";
 // ↑ ใช้ Client ID ตัวนี้ตัวเดียว (จากหน้า Credentials ของคุณ)
 
 /** callback จาก Google Identity Services */
